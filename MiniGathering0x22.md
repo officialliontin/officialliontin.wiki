@@ -76,7 +76,7 @@ linkStyle 0,1,2,3,4,5,6,7,8,9 stroke:#900C3F
 linkStyle 10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29 stroke:#581845
 ```
 ```mermaid
-%%{init: { 'logLevel': 'debug', 'theme': 'base' } }%%
+%%{init: {'securityLevel': 'loose', 'theme':'forest'}}%%
 journey
     title Vulnerability Classification
     section Severity
@@ -103,15 +103,15 @@ gitGraph
   commit id: "0.1 - 3.9"
   ```
 ```mermaid
-%%{init: { 'logLevel': 'debug', 'theme': 'base' } }%%
+%%{init: {'securityLevel': 'loose', 'theme':'default'}}%%
 gantt
 dateFormat  YYYY-MM-DD
 title Adding GANTT diagram to mermaid
 excludes weekdays 2014-01-10
 
 section A section
-Completed task            :done,    des1, 2014-01-06,2014-01-08
-Active task               :active,  des2, 2014-01-09, 3d
+Completed task            :done,    des1, #2014-01-06,2014-01-08
+Active task               :active,  des2, #2014-01-09, 3d
 Future task               :         des3, after des2, 5d
 Future task2              :         des4, after des3, 5d
 ```
